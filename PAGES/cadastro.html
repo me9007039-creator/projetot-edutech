@@ -25,11 +25,11 @@
         
         <!-- CONTEÚDO DA PÁGINA DO SITE -->
          <main>
-              <section id="formcadastro">
+              <section id="formcontato" class="cadastro">
                       <h1>cadastra-se</h1>
                       <P>Crie sua conta na EduTech</P>
-                      <form> 
-                        <label for="nomecadastro">nome completo:</<label>
+                      <form id="formecontato" class="cadastroform"> 
+                        <label for="nomecadastro">nome completo:</label>
                         <input id="nomecadastro" type="=text" required>
                         <br>
                         <label for="emailcadastro">email</label>
@@ -39,9 +39,10 @@
                         <input id="senhacadastro" type="password" required>
                         <br>
                         <label for="comfirmarsenhacadastro">comfirma senha</label>
-                        <input id="comfirmarsenhacadastro">comfirmar senha</label>
+                        <input id="comfirmarsenhacadastro">
                         <br>
                         <button type="submit">cadastrar</button>
+                        <p id="mensagemcadastro"> </p>
                         </label>
                       </form>
                       <p> já possui uma conta? <a href="login.html">fazer login</a></p>
@@ -57,6 +58,6 @@
             <p><a href="contato.html">Entre em Contato</a></p>
         </footer>
 
-
+        <script> src="../JS/auth.js"</script>
 
     </body>

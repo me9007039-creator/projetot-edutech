@@ -26,16 +26,17 @@
         <!-- CONTEÚDO DA PÁGINA DO SITE -->
          <main>
             
-            <section id="cotaineformlogin">
+            <section id="cotaineformlogin" class="login">
                       <h1>login</h1>
                       <p>Acesse sua conta na EduTech</p>
-                    <form id="formlogin">
+                    <form id="formlogin" class="loginform">
                            <label for="emaillogin">E-mail</label>
                            <input id="emaillogin"  type="email" required>
                            <br>
                            <label for="senhalongin">senha</label>
                            <input id="senhalongin" type="=password" required>
                            <button type="=submit">Entrar</button>
+                           <p id="mensagemlogin"></p>
                     </form>
                      <P>Ainda nao tem uma conta?</P> <a href="cadastro.html">cadastra-se</a></p>
             </section>
@@ -50,6 +51,7 @@
             <p><a href="contato.html">Entre em Contato</a></p>
         </footer>
 
-
+        <script src="../JS/auth.js"></script>
 
     </body>
+</html>

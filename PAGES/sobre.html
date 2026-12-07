@@ -4,6 +4,21 @@
         <title> EduTech - Formação em Tecnologia</title>
         <meta charset="UTF-8"> <!-- Permite acentos, cedilha e caracteres especiais-->
         <meta name="viewport" content="width-device-width,initial-scale=1.0">
+        <style>
+            .sobre {
+                padding: 30px 20px;
+            }
+
+            .sobre p {
+                text-align: center;
+            }
+
+            .valores-lista {
+                list-style: none;
+                padding: 0;
+                text-align: center;
+            } 
+        </style>
         <link rel="stylesheet" href="../CSS/style.css">
     </head>
 
@@ -26,10 +41,9 @@
         <!-- CONTEÚDO DA PÁGINA DO SITE -->
         <main>
             <!--secao principal da página sobre-->
-            <section>
+            <section class="sobre">
                 <!--título da págaina-->
-                <h2>sobre a EduTech</h2>
-
+                <h2>sobre a EduTech</h2>\
                 <!--texto falndo sobre a impressa-->
                 <p>A EduTech é uma escola da tecnologia focada em formacao prática</p>
 
@@ -41,11 +55,12 @@
                 <h3>nossos valores</h3>
 
                 <!-- listas de valores-->
-                 <ul>
+                 <ul class="valores-lista">
                     <li>compromiso</li>
                     <li>inovacao</li>
                     <li>transparencia</li>
                  </ul>
+                 
             </section>
 
         </main>
